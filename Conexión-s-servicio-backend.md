@@ -7,6 +7,7 @@ npm install @supabase/supabase-js @react-native-async-storage/async-storage reac
 ```
 
 # 2. Creación de cliente supabase
+src/services/clients/supabase.ts
 
 ```typescript
 import 'react-native-url-polyfill/auto';
@@ -32,6 +33,7 @@ export const supabase = createClient(supabaseUrl, publishableKey, {
 ```
 
 # 3. Creación de variables de entorno
+.env
 
 ```env
 PUBLIC_SUPABASE_URL=https://TU_PROYECTO.supabase.co
@@ -54,6 +56,7 @@ CREATE TABLE public.transactions (
 ```
 
 # 5. Creación guardado y listado
+src/screens/PlaygroundScreen.tsx
 
 ```tsx
 import { useState } from 'react';
